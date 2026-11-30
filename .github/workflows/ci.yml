@@ -71,7 +71,7 @@ jobs:
         submodules: recursive
     - uses: hendrikmuhs/ccache-action@d62db5f07c26379fc4b4e0916f098a92573c3b03 # v1.2.23
     - name: Cache APT packages
-      uses: awalsh128/cache-apt-pkgs-action@553a35bb8ebd9fcabcb1c9451aa4c98e1b4ca8a9 # v1.6.3
+      uses: awalsh128/cache-apt-pkgs-action@009d70260b0f2e115cfa77447f8bd04c8e797064 # v2.0.0
       with:
         packages: "build-essential g++ clang make jq xxd"
     - name: Build project with ${{ matrix.compiler.cxx }}
@@ -108,7 +108,7 @@ jobs:
         submodules: recursive
     - uses: hendrikmuhs/ccache-action@d62db5f07c26379fc4b4e0916f098a92573c3b03 # v1.2.23
     - name: Cache APT packages
-      uses: awalsh128/cache-apt-pkgs-action@553a35bb8ebd9fcabcb1c9451aa4c98e1b4ca8a9 # v1.6.3
+      uses: awalsh128/cache-apt-pkgs-action@009d70260b0f2e115cfa77447f8bd04c8e797064 # v2.0.0
       with:
         packages: "build-essential cmake make python3"
     - name: Compare pinned Google Rust primitives
@@ -129,7 +129,7 @@ jobs:
         submodules: recursive
     - uses: hendrikmuhs/ccache-action@d62db5f07c26379fc4b4e0916f098a92573c3b03 # v1.2.23
     - name: Cache APT packages
-      uses: awalsh128/cache-apt-pkgs-action@553a35bb8ebd9fcabcb1c9451aa4c98e1b4ca8a9 # v1.6.3
+      uses: awalsh128/cache-apt-pkgs-action@009d70260b0f2e115cfa77447f8bd04c8e797064 # v2.0.0
       with:
         packages: "build-essential make jq xxd g++"
     - name: Install WASI SDK
